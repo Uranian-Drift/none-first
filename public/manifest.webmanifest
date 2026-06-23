@@ -1,0 +1,25 @@
+{
+  "name": "NEON ANCHOR",
+  "short_name": "ANCHOR",
+  "description": "NEON BOND 夜航关系学院：情绪自主与稳定关系能力训练",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070A0F",
+  "theme_color": "#23F0C7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

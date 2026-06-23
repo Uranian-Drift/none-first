@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NEON ANCHOR maskable icon">
+  <rect width="512" height="512" fill="#070A0F"/>
+  <circle cx="256" cy="248" r="158" fill="#0B111A" stroke="#23F0C7" stroke-width="26"/>
+  <path d="M256 88v316M154 238h204M128 332c35 58 76 88 128 88s93-30 128-88" fill="none" stroke="#36A3FF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194 154h124" stroke="#A66CFF" stroke-width="24" stroke-linecap="round"/>
+</svg>

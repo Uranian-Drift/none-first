@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fallback": "/characters/placeholder.svg",
+  "characters": [
+    "gentle-female", "gentle-male", "independent-female", "independent-male",
+    "expressive-female", "expressive-male", "rational-female", "rational-male",
+    "explorer-female", "explorer-male", "responsible-female", "responsible-male",
+    "creative-female", "creative-male", "social-female", "social-male"
+  ],
+  "filesPerCharacter": ["portrait.webp", "silhouette.webp", "profile-card.webp"],
+  "replacementPattern": "/characters/{characterId}/{filename}"
+}
