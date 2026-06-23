@@ -1,0 +1,27 @@
+name: Unpack NEON ANCHOR deployment
+
+on:
+  push:
+    paths:
+      - "NEON-ANCHOR-Netlify-Git.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore project structure
+        run: |
+          unzip -q -o NEON-ANCHOR-Netlify-Git.zip
+          rm NEON-ANCHOR-Netlify-Git.zip
+          rm .github/workflows/unpack.yml
+      - name: Commit restored project
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add NEON ANCHOR Netlify deployment"
+          git push
